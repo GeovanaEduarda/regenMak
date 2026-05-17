@@ -1,0 +1,227 @@
+/* ========================================
+   REGENTRAK - QUEM SOMOS
+   ======================================== */
+
+.secao_quem_somos {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 24px;
+  background: url("../images/william.jpeg") center/cover no-repeat fixed;
+}
+
+.secao_quem_somos__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    160deg,
+    rgba(25, 58, 107, 0.88) 0%,
+    rgba(10, 22, 40, 0.75) 50%,
+    rgba(10, 22, 40, 0.85) 100%
+  );
+  z-index: 1;
+}
+
+.secao_quem_somos__conteudo {
+  position: relative;
+  z-index: 2;
+  max-width: 1140px;
+  width: 100%;
+}
+
+/* Titulo */
+.secao_quem_somos__titulo {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 800;
+  color: var(--branco);
+  text-align: center;
+  margin-bottom: 20px;
+  letter-spacing: -0.02em;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+}
+
+.secao_quem_somos__titulo::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: var(--laranja);
+  border-radius: 2px;
+  margin: 16px auto 0;
+}
+
+/* Descricao */
+.secao_quem_somos__descricao {
+  text-align: center;
+  font-size: clamp(0.95rem, 1.8vw, 1.1rem);
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 700px;
+  margin: 0 auto 40px;
+  line-height: 1.75;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Destaque marcas */
+.secao_quem_somos__destaque {
+  max-width: 700px;
+  margin: 0 auto 52px;
+  padding: 28px 32px;
+  background: linear-gradient(135deg, #c74e0e 0%, #f1722d 90%);
+  border-radius: 16px;
+  text-align: center;
+  box-shadow:
+    0 8px 32px rgba(199, 78, 14, 0.35),
+    0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: 0.35s ease;
+}
+
+.secao_quem_somos__destaque:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 12px 40px rgba(199, 78, 14, 0.45),
+    0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.secao_quem_somos__destaque_titulo {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 14px;
+}
+
+.secao_quem_somos__destaque_marcas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px 16px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--branco);
+}
+
+.separador {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 0.6rem;
+}
+
+/* Grid cards */
+.secao_quem_somos__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.secao_quem_somos__card {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 32px 24px;
+  border-radius: 16px;
+  text-align: center;
+  transition: 0.35s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.secao_quem_somos__card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--laranja), transparent);
+  opacity: 0;
+  transition: 0.35s ease;
+}
+
+.secao_quem_somos__card:hover {
+  transform: translateY(-8px);
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 12px 40px rgba(242, 107, 29, 0.15);
+}
+
+.secao_quem_somos__card:hover::before {
+  opacity: 1;
+}
+
+.secao_quem_somos__card_icone {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: rgba(242, 107, 29, 0.12);
+  color: var(--laranja);
+  transition: 0.35s ease;
+}
+
+.secao_quem_somos__card_icone svg {
+  width: 26px;
+  height: 26px;
+}
+
+.secao_quem_somos__card:hover .secao_quem_somos__card_icone {
+  background: var(--laranja);
+  color: var(--branco);
+}
+
+.secao_quem_somos__card_titulo {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--branco);
+  margin-bottom: 12px;
+}
+
+.secao_quem_somos__card_texto {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.65);
+  line-height: 1.65;
+}
+
+/* === RESPONSIVO === */
+@media (max-width: 900px) {
+  .secao_quem_somos {
+    min-height: auto;
+    padding: 80px 24px;
+    background-attachment: scroll;
+    background-image: none;
+  }
+
+  .secao_quem_somos__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .secao_quem_somos {
+    padding: 60px 16px;
+  }
+
+  .secao_quem_somos__grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  .secao_quem_somos__card {
+    padding: 28px 20px;
+  }
+
+  .secao_quem_somos__destaque {
+    padding: 24px 20px;
+  }
+
+  .secao_quem_somos__destaque_marcas {
+    font-size: 0.95rem;
+  }
+}
