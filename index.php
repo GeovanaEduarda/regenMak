@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RegenTrak | Técnico de Máquinas de Lavar em Regente Feijó</title>
+    <title>RegenMak | Técnico de Máquinas de Lavar em Regente Feijó</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -15,7 +15,7 @@
 <!-- ========== CABECALHO ========== -->
 <header class="cabecalho" id="cabecalho">
     <div class="cabecalho__container">
-        <a href="/" class="cabecalho__logo">RegenTrak</a>
+        <a href="/" class="cabecalho__logo">RegenMak</a>
         <nav class="cabecalho__nav" id="cabecalho__nav">
             <a href="#quem_somos" class="cabecalho__link">Quem Somos</a>
             <a href="#servicos" class="cabecalho__link">Serviços</a>
@@ -35,9 +35,9 @@
 <section class="hero_principal">
     <div class="hero_principal__overlay"></div>
     <div class="hero_principal__conteudo">
-        <h1 class="hero_principal__titulo">William, seu Especialista em Máquinas de Lavar em Regente Feijó</h1>
+        <h1 class="hero_principal__titulo">William, Especialista em Máquinas de Lavar em Regente Feijó</h1>
         <p class="hero_principal__subtitulo">Confiança, Qualidade e Peças Originais para o seu Eletrodoméstico</p>
-        <a href="#contato" class="botao_agendar">Agendar uma Visita Técnica &rarr;</a>
+        <a href="#contato" class="botao_agendar">Agendar uma Visita Técnica</a>
     </div>
 </section>
 
@@ -49,7 +49,7 @@
         <h2 class="secao_quem_somos__titulo">Quem Somos</h2>
 
         <p class="secao_quem_somos__descricao">
-            William iniciou a RegenTrak com a missão de oferecer um serviço especializado em manutenção
+            William iniciou a RegenMak com a missão de oferecer um serviço especializado em manutenção
             e higienização de máquinas de lavar, tanquinhos, centrífugas e microondas. Com dedicação total
             à satisfação do cliente, trabalhamos com transparência e compromisso em cada atendimento.
         </p>
@@ -190,10 +190,6 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
         </button>
     </div>
-
-    <div class="secao_antes_depois__instagram">
-        <p>Confira mais resultados no Instagram <a href="https://instagram.com/williansilvestrerocha" target="_blank" rel="noopener">@regentrak</a></p>
-    </div>
 </section>
 
 <!-- ========== SECAO CONTATO ========== -->
@@ -250,7 +246,7 @@
 
 <!-- ========== FOOTER ========== -->
 <footer class="footer">
-    <p class="footer__texto">&copy; 2026 <a href="/">RegenTrak</a>. Todos os direitos reservados.</p>
+    <p class="footer__texto">&copy; 2026 <a href="/">RegenMak</a>. Todos os direitos reservados.</p>
 </footer>
 
 <!-- ========== WHATSAPP FLUTUANTE ========== -->
